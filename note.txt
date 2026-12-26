@@ -1,0 +1,184 @@
+! || html:5
+shortcut key 
+alt + down arrow || up arrow
+multiple select => ctrl + D
+
+heading 
+h1 to h6
+html element => open tag | attribute |content | close tag
+paragraph => lorem || lorem*5 || 
+word => lorem3 || lorem3*5
+
+a tag
+block element & inline element
+hr 
+br
+img
+blockquote
+abbr
+ H2O => 2 = sub script
+23=8 => 3 = superscript
+
+figure>> img & figcaption 
+bold => b 
+italic => i 
+
+
+list
+ordered list => ol
+unordered list => ul
+nested list
+
+comment => Ctrl + /
+
+table => thead / tbody /tfoot
+thead => tr >> th 
+tbody => tr >> td
+rowsspan // colsspan 
+
+form 
+label 
+input
+connect label & input => input's id & label's for 
+type => text / email / password / tel / date / file / submit / radio => same name / checkbox => multiple select
+textarea 
+hint => placeholder=""
+required 
+readonly 
+select >> option => selected
+
+
+==================CSS===============================
+3 
+background-color ( property) : skyblue (value); => declaration 
+1. inline CSS => html open tag => style=""
+2. internal => html head => <style> </style>
+3. external => link => html head
+
+
+basic selector ( 4)
+1. uiversal selector => * ( all) 
+2. element selector => h1,p,span ,..... 
+3. class selector => . 
+4. id selector => # (unique) 
+
+id >> class > element 
+inline >> internal >> external 
+
+background-color
+color
+box-model => margin , padding , border
+
+border : border-width border-style border-color;
+border:none
+border: hidden
+content & border => padding
+padding: all;
+padding : top-bottom left-right;
+padding : top right bottom left;
+padding-top 
+padding-right
+padding-bottom
+padding-left
+
+element & element => margin
+margin: all;
+margin : top-bottom   left-right;
+margin : top right bottom left;
+margin-top 
+margin-right
+margin-bottom
+margin-left
+
+box-sizing: border-box
+font-size :
+font-style:
+font-weight:bold
+letter-spacing:
+line-height
+word-spacing
+text-transform: uppercase / lowercase/ capitalize
+text-decoration : underline / overline / none
+
+vertical-align: top / bottom / middle / text-top / text-bottom / sub / superscript
+
+text-align : center / left / right / justify
+
+background-img : url()
+background-position : center / top / bottom / center center
+background-size : cover / contain / auto / 300px 200px; / 100% 100% /  50% auto;
+
+
+color 
+name : red,blue 
+RGB : 0 to 255
+  background-color: rgb(red, green, blue);
+background-color: rgba(red, green, blue, alpha);
+0 to 1
+HSL = hue saturation lightness
+  background-color: hsl(hue, saturation, lightness);
+degree , % , 
+
+
+grid layout system => 2
+flex layout system => 1
+display:grid 
+grid-template-columns : px / fr / repeat(3,fr / px) / auto
+grid-template-rows : px / fr / repeat(3,fr / px) / auto
+grid-auto-columns : 
+grid-auto-rows : 
+gap
+column-gap /  row-gap 
+grid-column-start / grid-column-end => grid-column : start / end
+grid-row-start / grid-row-end => grid-row : start / end
+
+flex 
+display: flex;
+flex-direction : column / row / row-reverse / column-reverse
+x-axis / y-axis
+x-axis => justify-content : center/ right / left / space-between / space-evenly / space-around
+y-axis => align-item 
+
+
+=============media Query ================
+
+@media (condition){
+  css code
+}
+
+mobile first => min-width 
+desktop first => max-width
+
+display: block => အပြည့်ယူ // width , height သတ်မှတ်လို့ရ
+display: inline => content ရှိသလောက်ယူ /  width , height သတ်မှတ်လို့မရ
+display:inline-block => content ရှိသလောက်ယူ /  width , height သတ်မှတ်လို့ရ 
+
+
+static ( default)
+relative
+absolute
+fixed
+sticky
+
+
+
+================ Naming Convention ===============================
+1. camelCase => position sticky = positionSticky / gridContainer
+variables // functions // object properties
+
+2. PascalCase = > position sticky = positionSticky
+class name // constructor name // 
+
+3. snake_case => position_sticky 
+
+4. kabab-case => position-sticky
+css class name 
+html file name
+
+5. UPPER_SNAKE_CASE => POSITION_STICKY 
+
+====================== Pseudo class selector =======
+
+1. :hover 
+2. :active => element click 
+3. :focus 

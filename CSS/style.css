@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=Iceland&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sevillana&display=swap");
+
+h1 {
+  background-color: rgb(245, 54, 187);
+}
+
+.txt {
+  border: 2px solid blue;
+  /* border-width: 7px;
+    border-style: dashed;
+    border-color: blue; */
+
+  /* padding: 30px; */
+  /* padding: 10px 30px; */
+  padding: 10px 20px 30px 40px;
+  /* padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+    padding-left: 40px; */
+
+  margin: 50px;
+
+  /* width: 300px; */
+  height: 200px;
+  box-sizing: border-box;
+  border-radius: 20px;
+
+  font-size: 20px;
+  font-weight: bold;
+  font-style: italic;
+
+  text-transform: capitalize;
+  word-spacing: 20px;
+  /* letter-spacing: 20px; */
+  line-height: 40px;
+  text-decoration: overline;
+}
+a {
+  text-decoration: none;
+}
+
+.cat {
+  vertical-align: super;
+}
+
+.bg-img {
+  /* background-image: url("../images/cat.png"); */
+  /* background-image: linear-gradient(to right, red, blue); */
+  /* background-repeat: no-repeat; */
+  /* background-size: contain; */
+  /* background-size: auto; */
+  /* background-size: 300px 200px; */
+  /* background-size: 100% 100%; */
+  /* background-size: 50% auto; */
+  background-size: cover;
+  background-position: center center;
+  text-align: justify;
+  line-height: 30px;
+  word-spacing: 10px;
+
+  /* background-color: red; */
+  /* background-color: rgb(211, 14, 106); */
+  /* background-color: rgba(51, 153, 41, 0.61); */
+  /* background-color: hsl(236, 52%, 56%); */
+  background-color: #29751a8e;
+
+  /* font-family: "Sevillana", cursive; */
+}
+
+h1 {
+  text-align: left;
+}
+
+.po-relative {
+  position: absolute;
+  /* top: -90px;
+  left: 20px; */
+  top: -20px;
+  right: 20px;
+  z-index: 100;
+}
+
+.relative {
+  border: 1px solid black;
+  width: 300px;
+  height: 300px;
+  position: relative;
+}
+.relative-txt {
+  position: relative;
+  z-index: 20;
+}
+
+.message {
+  border: 1px solid black;
+  display: inline;
+  padding: 5px 13px;
+  border-radius: 5px;
+  position: relative;
+}
+.badge {
+  position: absolute;
+  border: 1px solid red;
+  background-color: red;
+  color: white;
+  width: 20px;
+  height: 20px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top:-15px;
+  right:-15px;
+}
+
+div {
+  margin: 50px;
+}
